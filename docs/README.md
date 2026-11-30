@@ -1,4 +1,4 @@
-# Лабораторная работа №2 (+№4) по Инструментальным средствам разработки ПО
+# Лабораторная работа №2 (+№4 и №5) по Инструментальным средствам разработки ПО
 
 ## Описание
 В проекте содержатся набор программ на Python для вычисления площадей и периметров фигур, а так же тесты для проверки.
@@ -14,6 +14,7 @@
 - `test_rectangle.py`
 - `test_square.py`
 - `test_triangle.py`
+- 'main.yml'
 
 ### Клонирование репозитория
 ``` bash
@@ -140,5 +141,7 @@ def perimeter (a, b, c):
 - fix: update square's description of functions 083629c
 - fix: update triangle's description of functions f721459
 - add: add testes be00e00
+- add: add workflow for unit tests e2f44c3
+- fix: fix name of folder for workflow 118c3ac
 ### Автор
 Матафонова Виктория Евгеньевна 561864
